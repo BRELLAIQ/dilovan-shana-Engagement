@@ -756,6 +756,7 @@
         <video
             id="intro-video"
             src="1000107372.mp4"
+            muted
             playsinline
             webkit-playsinline
             preload="auto">
@@ -1313,7 +1314,6 @@
             const overlay = document.getElementById("video-intro-overlay");
             if (overlay) {
                 overlay.addEventListener("click", startIntroVideo);
-                overlay.addEventListener("touchstart", startIntroVideo, { passive: true });
             }
 
             document.getElementById("lang-toggle").addEventListener("click", () => {
