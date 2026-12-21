@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Dilovan &amp; Shana | Wedding Invitation</title>
-    <meta property="og:title" content="Dilovan & Shana | Wedding Invitation">
-    <meta property="og:description" content="We joyfully invite you to celebrate our wedding at Media Saray on December 25, 2026.">
+    <title>Dilovan &amp; Shana | Engagement Invitation</title>
+    <meta property="og:title" content="Dilovan & Shana | Engagement Invitation">
+    <meta property="og:description" content="We joyfully invite you to celebrate our engagement at Media Saray on December 25, 2026.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
             --sage-deep: #1B2A4A;
@@ -36,13 +36,9 @@
             min-height: 100vh;
             background: radial-gradient(circle at top, #F5F2EC 0%, #E8E3DB 100%);
             color: var(--ivory);
-            font-family: 'Montserrat', 'Tajawal', sans-serif;
+            font-family: 'Montserrat', sans-serif;
             overflow-x: hidden;
             -webkit-font-smoothing: antialiased;
-        }
-
-        html[lang="ar"] body {
-            font-family: 'Tajawal', 'Montserrat', sans-serif;
         }
 
         .font-ar-cal {
@@ -122,7 +118,7 @@
         .corner-bl { bottom: -2px; left: -2px; transform: scaleY(-1); }
         .corner-br { bottom: -2px; right: -2px; transform: scale(-1, -1); }
 
-        /* Floating Controls (Language & Audio) */
+        /* Floating Audio Control */
         .floating-controls {
             position: fixed;
             top: 16px;
@@ -132,7 +128,7 @@
             max-width: 440px;
             padding: 0 22px;
             display: flex;
-            justify-content: space-between;
+            justify-content: flex-end;
             align-items: center;
             z-index: 45;
             pointer-events: none;
@@ -254,7 +250,6 @@
             object-fit: cover;
         }
 
-        /* Ambient Glow & Tick Animations */
         @keyframes glowPulse {
             0%, 100% { opacity: 0.22; transform: scale(0.96); }
             50% { opacity: 0.48; transform: scale(1.06); }
@@ -298,72 +293,7 @@
             font-weight: 400;
         }
 
-        /* SECTION 2: Exact Watercolor Banquet Table Artwork Window */
-        .table-artwork-section {
-            position: relative;
-            margin: 8px -16px 26px;
-            border-top: none;
-            border-bottom: none;
-            background: transparent;
-            overflow: hidden;
-            height: 290px;
-            -webkit-mask-image:
-                linear-gradient(to bottom, transparent 0%, black 14%, black 86%, transparent 100%),
-                linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
-            -webkit-mask-composite: source-in;
-            mask-image:
-                linear-gradient(to bottom, transparent 0%, black 14%, black 86%, transparent 100%),
-                linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%);
-            mask-composite: intersect;
-        }
-
-        .table-artwork-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center 33%;
-            display: block;
-            transform: scale(1.04);
-            transition: transform 2.4s cubic-bezier(0.22, 1, 0.36, 1);
-        }
-
-        #invitation-main.revealed .table-artwork-img {
-            transform: scale(1);
-        }
-
-        /* Soft warm chandelier & candle glow overlay on the artwork */
-        .candle-glow-overlay {
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            background:
-                radial-gradient(circle at 50% 24%, rgba(255, 232, 168, 0.34) 0%, transparent 32%),
-                radial-gradient(circle at 46% 56%, rgba(255, 224, 150, 0.22) 0%, transparent 22%),
-                linear-gradient(180deg, rgba(250, 248, 245, 0.55) 0%, transparent 18%, transparent 82%, rgba(250, 248, 245, 0.65) 100%);
-            animation: glowPulse 4.5s ease-in-out infinite;
-        }
-
-        /* Fallback banner text only if the local image fails to load */
-        .artwork-fallback {
-            display: none;
-            width: 100%;
-            height: 100%;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-            text-align: center;
-            padding: 24px;
-            background: linear-gradient(180deg, #8DA382 0%, #708866 100%);
-            color: var(--white);
-        }
-
-        .artwork-fallback p {
-            font-size: 13px;
-            margin-top: 8px;
-            color: var(--ivory-soft);
-        }
-
-        /* SECTION 3: Monogram Crest & Couple Details */
+        /* SECTION 2: Monogram Crest & Couple Details */
         .couple-section {
             text-align: center;
             padding: 8px 10px 24px;
@@ -379,14 +309,8 @@
             justify-content: center;
         }
 
-        .invite-line-ar {
-            font-size: 16px;
-            color: var(--white);
-            margin-bottom: 4px;
-        }
-
         .invite-line-en {
-            font-size: 13.5px;
+            font-size: 14px;
             color: var(--ivory-soft);
             margin-bottom: 14px;
             letter-spacing: 0.04em;
@@ -404,6 +328,7 @@
             font-weight: 600;
             text-transform: uppercase;
             text-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+            margin-bottom: 14px;
         }
 
         .names-en .name-amp {
@@ -416,24 +341,11 @@
             font-weight: 400;
         }
 
-        .names-ar {
-            font-size: 24px;
-            color: var(--ivory);
-            margin-top: 4px;
-            margin-bottom: 14px;
-        }
-
         .wedding-date-en {
             font-size: 18px;
             font-weight: 500;
             color: var(--white);
             letter-spacing: 0.06em;
-        }
-
-        .wedding-date-ar {
-            font-size: 15px;
-            color: var(--ivory-soft);
-            margin-top: 2px;
             margin-bottom: 16px;
         }
 
@@ -470,7 +382,7 @@
             margin-top: 4px;
         }
 
-        /* SECTION 4: Venue Badge & Actions */
+        /* SECTION 3: Venue Badge & Actions */
         .venue-section {
             text-align: center;
             padding: 18px 6px 24px;
@@ -525,7 +437,7 @@
             transform: scale(0.97);
         }
 
-        /* SECTION 5: Vertical Timeline with Dots & Connectors */
+        /* SECTION 4: Vertical Timeline */
         .timeline-section {
             padding: 22px 6px 26px;
             border-top: 1px solid rgba(27, 42, 74, 0.16);
@@ -605,15 +517,7 @@
             line-height: 1.3;
         }
 
-        .tl-title-ar {
-            font-size: 12px;
-            color: var(--ivory-soft);
-            margin-top: 2px;
-            direction: rtl;
-            text-align: left;
-        }
-
-        /* SECTION 6: Closing Message & Subtle WhatsApp RSVP */
+        /* SECTION 5: Closing Message & Subtle WhatsApp RSVP */
         .closing-section {
             text-align: center;
             padding: 24px 12px 12px;
@@ -663,7 +567,7 @@
         }
 
         /* =========================================================
-           1. INTRO VIDEO OVERLAY
+           INTRO VIDEO OVERLAY
            ========================================================= */
         #video-intro-overlay {
             position: fixed;
@@ -707,18 +611,9 @@
             opacity: 0;
         }
 
-        .caption-ar {
-            display: block;
-            font-size: 16px;
-            color: #3E5039;
-            font-family: 'Tajawal', sans-serif;
-            margin-bottom: 4px;
-            text-shadow: 0 1px 6px rgba(255, 255, 255, 0.85);
-        }
-
         .caption-en {
             display: block;
-            font-size: 12px;
+            font-size: 13px;
             letter-spacing: 0.24em;
             text-transform: uppercase;
             color: #4F6349;
@@ -741,17 +636,14 @@
     <!-- Continuous Falling Botanicals (z-index: 25) -->
     <div id="botanicals-layer" aria-hidden="true"></div>
 
-    <!-- Floating Bilingual & Audio Controls -->
+    <!-- Floating Audio Control -->
     <div class="floating-controls">
-        <button id="lang-toggle" class="control-pill" type="button" aria-label="Switch Language">
-            <span id="lang-label">AR</span>
-        </button>
         <button id="audio-toggle" class="control-pill" type="button" aria-label="Toggle Sound">
             <span id="audio-icon">🔇</span>
         </button>
     </div>
 
-    <!-- 1. INTRO VIDEO OVERLAY (Plays only when user taps) -->
+    <!-- INTRO VIDEO OVERLAY (Plays only when user taps) -->
     <div id="video-intro-overlay" role="button" tabindex="0" aria-label="Tap the seal to open">
         <video
             id="intro-video"
@@ -762,7 +654,6 @@
             preload="auto">
         </video>
         <div class="envelope-caption" id="video-caption">
-            <span class="caption-ar">اضغط على الختم للفتح</span>
             <span class="caption-en">Tap the seal to open</span>
         </div>
     </div>
@@ -807,7 +698,7 @@
                 </svg>
 
                 <!-- HERO VIDEO AT THE TOP OF THE PAGE (Plays once, stops on their names) -->
-                <section class="hero-video-section" aria-label="Wedding Hero Video">
+                <section class="hero-video-section" aria-label="Engagement Hero Video">
                     <video
                         id="hero-top-video"
                         class="hero-video"
@@ -819,7 +710,7 @@
                     </video>
                 </section>
 
-                <!-- TOP SECTION: BISMILLAH & SURAH AR-RUM 30:21 -->
+                <!-- TOP SECTION: BISMILLAH & SURAH AR-RUM 30:21 (Arabic Quran kept as requested) -->
                 <section class="quran-section">
                     <p class="bismillah-text font-ar-cal">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
                     <p class="ayah-ar font-ar-cal">
@@ -830,29 +721,21 @@
                     </p>
                 </section>
 
-                <!-- SECOND SECTION: EXACT WATERCOLOR BANQUET TABLE ARTWORK -->
-                <!-- <section class="table-artwork-section" aria-label="Watercolor wedding banquet table">
+                <!-- SECOND SECTION: EXACT WATERCOLOR BANQUET TABLE ARTWORK (Commented out)
+                <section class="table-artwork-section" aria-label="Watercolor banquet table">
                     <img
                         id="table-hero-img"
                         class="table-artwork-img"
                         src="watermarked_img_5945437105306463529.jpg"
-                        alt="Watercolor wedding banquet table with chandelier and white floral garlands"
-                        onerror="this.style.display='none'; document.getElementById('artwork-fallback').style.display='flex';"
+                        alt="Watercolor banquet table with chandelier and white floral garlands"
                     >
-                    <div class="candle-glow-overlay" aria-hidden="true"></div>
-                    <div id="artwork-fallback" class="artwork-fallback">
-                        <svg width="42" height="42" viewBox="0 0 64 64" fill="none">
-                            <circle cx="25" cy="34" r="12" stroke="#FFFFFF" stroke-width="2"/>
-                            <circle cx="39" cy="34" r="12" stroke="#FFFFFF" stroke-width="2"/>
-                        </svg>
-                        <p>Place <strong>watermarked_img_5945437105306463529.jpg</strong> next to this HTML file to display the banquet table artwork.</p>
-                    </div>
-                </section> -->
+                </section>
+                -->
 
                 <!-- THIRD SECTION: MONOGRAM, COUPLE DETAILS & LIVE COUNTDOWN -->
                 <section class="couple-section">
                     <div class="crest-wrap">
-                        <svg width="196" height="108" viewBox="0 0 220 116" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Intertwined gold wedding rings with D and SH monogram">
+                        <svg width="196" height="108" viewBox="0 0 220 116" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Intertwined gold engagement rings with D and SH monogram">
                             <defs>
                                 <linearGradient id="ringGoldL" x1="20" y1="12" x2="120" y2="108" gradientUnits="userSpaceOnUse">
                                     <stop offset="0%" stop-color="#F7E7B8"/>
@@ -898,35 +781,32 @@
                         </svg>
                     </div>
 
-                    <p class="invite-line-ar" data-i18n="inviteAr">بكل حب وسرور ندعوكم لحضور حفل زفاف</p>
-                    <p class="invite-line-en font-serif-en" data-i18n="inviteEn">We joyfully invite you to the wedding celebration of</p>
+                    <p class="invite-line-en font-serif-en">We joyfully invite you to the engagement celebration of</p>
 
                     <h1 id="hero-names-en" class="names-en font-serif-en">
                         <span id="groom-name-en">DILOVAN</span>
                         <span class="name-amp">&amp;</span>
                         <span id="bride-name-en">SHANA</span>
                     </h1>
-                    <p id="hero-names-ar" class="names-ar font-ar-cal">ديلوفان &amp; شانا</p>
 
                     <p id="hero-date-en" class="wedding-date-en font-serif-en">December 25, 2026</p>
-                    <p id="hero-date-ar" class="wedding-date-ar">٢٥ ديسمبر ٢٠٢٦</p>
 
                     <div class="countdown-grid" dir="ltr">
                         <div class="cd-box">
                             <span id="cd-days" class="cd-num font-serif-en">00</span>
-                            <span class="cd-label" data-i18n="days">Days</span>
+                            <span class="cd-label">Days</span>
                         </div>
                         <div class="cd-box">
                             <span id="cd-hours" class="cd-num font-serif-en">00</span>
-                            <span class="cd-label" data-i18n="hours">Hours</span>
+                            <span class="cd-label">Hours</span>
                         </div>
                         <div class="cd-box">
                             <span id="cd-minutes" class="cd-num font-serif-en">00</span>
-                            <span class="cd-label" data-i18n="minutes">Minutes</span>
+                            <span class="cd-label">Minutes</span>
                         </div>
                         <div class="cd-box">
                             <span id="cd-seconds" class="cd-num font-serif-en">00</span>
-                            <span class="cd-label" data-i18n="seconds">Seconds</span>
+                            <span class="cd-label">Seconds</span>
                         </div>
                     </div>
                 </section>
@@ -937,32 +817,32 @@
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/>
                         </svg>
-                        <span id="venue-badge">Media Saray / ميديا سراي</span>
+                        <span id="venue-badge">Media Saray</span>
                     </div>
                     <div class="venue-actions">
                         <a id="btn-directions" class="action-btn" target="_blank" rel="noopener noreferrer">
-                            <span data-i18n="getDirections">Get Directions</span>
+                            <span>Get Directions</span>
                         </a>
                         <button id="btn-calendar" class="action-btn" type="button">
-                            <span data-i18n="addCalendar">Add to Calendar</span>
+                            <span>Add to Calendar</span>
                         </button>
                     </div>
                 </section>
 
                 <!-- FIFTH SECTION: VERTICAL TIMELINE -->
                 <section class="timeline-section">
-                    <p class="section-eyebrow" data-i18n="timelineEyebrow">Wedding Schedule</p>
+                    <p class="section-eyebrow">Engagement Schedule</p>
                     <div id="timeline-container" class="timeline-list"></div>
                 </section>
 
                 <!-- SIXTH SECTION: CLOSING MESSAGE & SUBTLE WHATSAPP RSVP -->
                 <section class="closing-section">
-                    <p class="closing-text font-serif-en" data-i18n="closingMsg">
+                    <p class="closing-text font-serif-en">
                         We are grateful to celebrate this beautiful beginning surrounded by our beloved family and friends. May this day bring us wonderful memories to cherish for years to come.
                     </p>
                     <p class="closing-sign">With Love • Dilovan &amp; Shana</p>
                     <a id="btn-rsvp" class="rsvp-subtle-btn" target="_blank" rel="noopener noreferrer">
-                        <span data-i18n="rsvpBtn">RSVP via WhatsApp</span>
+                        <span>RSVP via WhatsApp</span>
                     </a>
                 </section>
 
@@ -971,95 +851,38 @@
     </div>
 
     <script>
-        /* =========================================================
-           SINGLE EASY-TO-EDIT CONFIGURATION OBJECT
-           ========================================================= */
         const INVITE_CONFIG = {
             isoDate: "2026-12-25T17:00:00",
             endIsoDate: "2026-12-25T20:00:00",
-            tableImage: "watermarked_img_5945437105306463529.jpg",
-            groom: { en: "DILOVAN", ar: "دلوڤان" },
-            bride: { en: "SHANA", ar: "شانا" },
-            displayDate: { en: "December 25, 2026", ar: "٢٥ ديسمبر ٢٠٢٦" },
-            venueName: { en: "Media Saray", ar: "ميديا سراي" },
+            groom: "DILOVAN",
+            bride: "SHANA",
+            displayDate: "December 25, 2026",
+            venueName: "Media Saray",
             googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Media+Saray",
             whatsappNumber: "9647500000000",
-            rsvpMessage: {
-                en: "Hello, I would love to confirm my attendance at Dilovan & Shana's wedding on December 25, 2026. Congratulations!",
-                ar: "مرحباً، أود تأكيد حضوري لحفل زفاف دلوڤان وشانا يوم ٢٥ ديسمبر ٢٠٢٦. ألف مبروك!"
-            },
+            rsvpMessage: "Hello, I would love to confirm my attendance at Dilovan & Shana's engagement on December 25, 2026. Congratulations!",
             timeline: [
-                { time: "5:00 PM", en: "Guests Arrival / Welcome", ar: "وصول الضيوف والترحيب" },
-                { time: "5:15 PM", en: "Couple's Entrance", ar: "دخول العروسين" },
-                { time: "5:40 PM", en: "Cake Cutting & Rings", ar: "قطع قالب الحلوى وتبادل المحابس" },
-                { time: "6:00 PM", en: "Desserts Meal", ar: "تقديم الحلويات والعشاء" },
-                { time: "6:20 PM", en: "Photos & Celebration", ar: "التقاط الصور والاحتفال" }
+                { time: "5:00 PM", title: "Guests Arrival / Welcome" },
+                { time: "5:15 PM", title: "Couple's Entrance" },
+                { time: "5:40 PM", title: "Cake Cutting & Rings" },
+                { time: "6:00 PM", title: "Desserts Meal" },
+                { time: "6:20 PM", title: "Photos & Celebration" }
             ]
         };
 
-        const UI_TEXT = {
-            en: {
-                inviteAr: "بكل حب وسرور ندعوكم لحضور حفل زفاف",
-                inviteEn: "We joyfully invite you to the wedding celebration of",
-                days: "Days",
-                hours: "Hours",
-                minutes: "Minutes",
-                seconds: "Seconds",
-                getDirections: "Get Directions",
-                addCalendar: "Add to Calendar",
-                timelineEyebrow: "Wedding Schedule",
-                closingMsg: "We are grateful to celebrate this beautiful beginning surrounded by our beloved family and friends. May this day bring us wonderful memories to cherish for years to come.",
-                rsvpBtn: "RSVP via WhatsApp"
-            },
-            ar: {
-                inviteAr: "بكل حب وسرور ندعوكم لحضور حفل زفاف",
-                inviteEn: "We joyfully invite you to the wedding celebration of",
-                days: "أيام",
-                hours: "ساعات",
-                minutes: "دقائق",
-                seconds: "ثوانٍ",
-                getDirections: "الحصول على الاتجاهات",
-                addCalendar: "إضافة إلى التقويم",
-                timelineEyebrow: "برنامج الحفل",
-                closingMsg: "We are grateful to celebrate this beautiful beginning surrounded by our beloved family and friends. May this day bring us wonderful memories to cherish for years to come.",
-                rsvpBtn: "تأكيد الحضور عبر واتساب"
-            }
-        };
-
-        let currentLang = "en";
         let videoStarted = false;
         let lastSeconds = null;
         let audioCtx = null;
         let isMuted = true;
 
-        function applyLanguage(lang) {
-            currentLang = lang;
-            const html = document.documentElement;
-            html.setAttribute("lang", lang);
-            html.setAttribute("dir", lang === "ar" ? "rtl" : "ltr");
-
-            document.getElementById("lang-label").textContent = lang === "en" ? "AR" : "EN";
-
-            document.querySelectorAll("[data-i18n]").forEach((el) => {
-                const key = el.getAttribute("data-i18n");
-                if (UI_TEXT[lang][key]) el.textContent = UI_TEXT[lang][key];
-            });
-
-            document.getElementById("groom-name-en").textContent = INVITE_CONFIG.groom.en;
-            document.getElementById("bride-name-en").textContent = INVITE_CONFIG.bride.en;
-            document.getElementById("hero-names-ar").textContent =
-                `${INVITE_CONFIG.groom.ar} & ${INVITE_CONFIG.bride.ar}`;
-            document.getElementById("hero-date-en").textContent = INVITE_CONFIG.displayDate.en;
-            document.getElementById("hero-date-ar").textContent = INVITE_CONFIG.displayDate.ar;
-            document.getElementById("venue-badge").textContent =
-                `${INVITE_CONFIG.venueName.en} / ${INVITE_CONFIG.venueName.ar}`;
-
-            const imgEl = document.getElementById("table-hero-img");
-            if (imgEl && INVITE_CONFIG.tableImage) imgEl.src = INVITE_CONFIG.tableImage;
-
+        function populateInvitation() {
+            document.getElementById("groom-name-en").textContent = INVITE_CONFIG.groom;
+            document.getElementById("bride-name-en").textContent = INVITE_CONFIG.bride;
+            document.getElementById("hero-date-en").textContent = INVITE_CONFIG.displayDate;
+            document.getElementById("venue-badge").textContent = INVITE_CONFIG.venueName;
             document.getElementById("btn-directions").href = INVITE_CONFIG.googleMapsUrl;
             document.getElementById("btn-rsvp").href =
-                `https://wa.me/${INVITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(INVITE_CONFIG.rsvpMessage[lang])}`;
+                `https://wa.me/${INVITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(INVITE_CONFIG.rsvpMessage)}`;
 
             document.getElementById("timeline-container").innerHTML = INVITE_CONFIG.timeline
                 .map((item) => `
@@ -1067,8 +890,7 @@
                         <div class="tl-time">${item.time}</div>
                         <div class="tl-connector"><span class="tl-dot"></span></div>
                         <div class="tl-content">
-                            <div class="tl-title-en">${item.en}</div>
-                            <div class="tl-title-ar">${item.ar}</div>
+                            <div class="tl-title-en">${item.title}</div>
                         </div>
                     </div>
                 `).join("");
@@ -1105,12 +927,12 @@
             const ics = [
                 "BEGIN:VCALENDAR",
                 "VERSION:2.0",
-                "PRODID:-//Dilovan & Shana Wedding//EN",
+                "PRODID:-//Dilovan & Shana Engagement//EN",
                 "BEGIN:VEVENT",
                 `DTSTART:${fmt(start)}`,
                 `DTEND:${fmt(end)}`,
-                `SUMMARY:${INVITE_CONFIG.groom.en} & ${INVITE_CONFIG.bride.en} Wedding`,
-                `LOCATION:${INVITE_CONFIG.venueName.en}`,
+                `SUMMARY:${INVITE_CONFIG.groom} & ${INVITE_CONFIG.bride} Engagement`,
+                `LOCATION:${INVITE_CONFIG.venueName}`,
                 "DESCRIPTION:We are grateful to celebrate this beautiful beginning surrounded by our beloved family and friends.",
                 "END:VEVENT",
                 "END:VCALENDAR"
@@ -1120,7 +942,7 @@
             const url = URL.createObjectURL(blob);
             const a = document.createElement("a");
             a.href = url;
-            a.download = "dilovan-shana-wedding.ics";
+            a.download = "dilovan-shana-engagement.ics";
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);
@@ -1253,7 +1075,7 @@
             }
         }
 
-        /* PLAY INTRO VIDEO ONLY ON USER TAP, THEN REVEAL & PLAY HERO VIDEO ONCE */
+        /* PLAY INTRO VIDEO ONLY ON USER CLICK, THEN REVEAL & PLAY HERO VIDEO ONCE */
         function startIntroVideo() {
             if (videoStarted) return;
             const video = document.getElementById("intro-video");
@@ -1306,7 +1128,7 @@
         }
 
         window.addEventListener("DOMContentLoaded", () => {
-            applyLanguage("en");
+            populateInvitation();
             updateCountdown();
             setInterval(updateCountdown, 1000);
             startFallingBotanicals();
@@ -1315,10 +1137,6 @@
             if (overlay) {
                 overlay.addEventListener("click", startIntroVideo);
             }
-
-            document.getElementById("lang-toggle").addEventListener("click", () => {
-                applyLanguage(currentLang === "en" ? "ar" : "en");
-            });
 
             document.getElementById("audio-toggle").addEventListener("click", () => {
                 if (isMuted) {
